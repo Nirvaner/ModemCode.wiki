@@ -1,5 +1,6 @@
 ## Обновляем raspbian
 `sudo apt-get update`
+<br/>`sudo apt-get upgrade`
 ## Включаем root пользователя
 `sudo passwd root`
 <br/>После этого вводим пароль и логинимся под root-ом
