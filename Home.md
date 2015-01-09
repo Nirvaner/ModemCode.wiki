@@ -1,6 +1,6 @@
 [Настройка Raspberry Pi]
-<br/>
 (https://github.com/Nirvaner/ModemCode/wiki/%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-Raspberry-Pi)
+<br/>
 <br/>Порт сервера для инициализации модема: 10100
 <br/>Порт сервера для сервиса: 10101
 <br/>Порт сервера для приема пакетов: 10102
