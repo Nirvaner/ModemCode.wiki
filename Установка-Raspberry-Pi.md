@@ -39,3 +39,10 @@
 ## Установить python
 ## Установить snap7 для питона
 ## Настроить точку доступа SKD
+## Установить node js
+Скачиваем
+<br/>`wget http://nodejs.org/dist/v0.10.2/node-v0.10.2-linux-arm-pi.tar.gz`
+<br/>Распаковываем
+<br/>`tar -xvzf node-v0.10.2-linux-arm-pi.tar.gz`
+<br/>Можно перенести в любую папку и использовать
+<br/>`mv node-v0.10.2-linux-arm-pi.tar.gz /devir/ModemCode/skd/`
