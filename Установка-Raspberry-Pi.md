@@ -46,3 +46,15 @@
 <br/>`tar -xvzf node-v0.10.2-linux-arm-pi.tar.gz`
 <br/>Можно перенести в любую папку и использовать
 <br/>`mv node-v0.10.2-linux-arm-pi.tar.gz /devir/ModemCode/skd/`
+<br/>Регистрируем переменные в системе
+<br/>`NODE_JS_HOME=/home/pi/node-v0.10.2-linux-arm-pi`
+<br/>`PATH=$PATH:$NODE_JS_HOME/bin`
+<br/>Проверяем регистрацию
+<br/>`npm —version`
+### Установка node_modules
+`npm install gpio`
+<br/>`npm install express`
+<br/>`npm install socket.io`
+<br/>
+<br/>
+<br/>
