@@ -51,9 +51,10 @@
 <br/>`wget "http://citylan.dl.sourceforge.net/project/snap7/1.3.0/snap7-full-1.3.0.tar.gz"`
 <br/>Распаковываем
 <br/>`tar -xzvf snap7-full-1.3.0.tar.gz`
-<br/>
-<br/>
-<br/>
+<br/>Переходим в подпапку
+<br/>`cd snap7-full-1.3.0/build/unix`
+<br/>Собираем и устанавливаем
+<br/>`make –f arm_v6_linux.mk all`
 ## Настроить точку доступа SKD
 ## Установить node js
 Скачиваем
