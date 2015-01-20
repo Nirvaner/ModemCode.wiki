@@ -47,6 +47,14 @@
 <br/>`root ALL = NOPASSWD: /opt/sakis3g/sakis3g`
 ## Установить python
 ## Установить snap7 для питона
+Чтобы скачать последнюю версию snap7, нужно перейти на офсайт `http://snap7.sourceforge.net/`
+<br/>Скачиваем архив snap7 (ссылка для версии 1.3.0)
+<br/>`wget "http://citylan.dl.sourceforge.net/project/snap7/1.3.0/snap7-full-1.3.0.7z"`
+<br/>
+<br/>
+<br/>
+<br/>
+<br/>
 ## Настроить точку доступа SKD
 ## Установить node js
 Скачиваем
