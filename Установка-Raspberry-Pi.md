@@ -18,6 +18,9 @@
 <br/>`nano /etc/default/ntp`
 <br/>и коментим строку
 <br/>`NTPD_OPTS='-g'`
+## Установка git
+Устанавливаем
+<br/>`apt-get install git`
 ## Настройка для 3g модема
 Установка usb-modeswitch
 <br/>`sudo apt-get install usb-modeswitch`
@@ -54,7 +57,7 @@
 <br/>Переходим в подпапку
 <br/>`cd snap7-full-1.3.0/build/unix`
 <br/>Собираем и устанавливаем
-<br/>`make –f arm_v6_linux.mk all`
+<br/>`make -f arm_v6_linux.mk all`
 ## Настроить точку доступа SKD
 ## Установить node js
 Скачиваем
