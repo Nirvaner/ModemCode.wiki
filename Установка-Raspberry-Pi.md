@@ -45,6 +45,7 @@
 <br/>`cd snap7-full-1.3.0/build/unix`
 <br/>`make -f arm_v6_linux.mk all`
 ## Настроить точку доступа SKD
+Скачиваем программы
 ## Установить node js
 Скачиваем
 <br/>`wget http://nodejs.org/dist/v0.10.2/node-v0.10.2-linux-arm-pi.tar.gz`
