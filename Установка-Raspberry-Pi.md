@@ -49,7 +49,7 @@
 <br/>apt-get install isc-dhcp-server
 <br/>apt-get install hostapd
 <br/>
-<br/>Создаем или пересоздаем файлы с содержимым
+<br/>Редактируем файлы
 <br/>`nano /etc/dhcp/dhcpd.conf`
 <br/>subnet 10.0.0.0 netmask 255.255.255.0 {
 <br/>range 10.0.0.10 10.10.0.20;
