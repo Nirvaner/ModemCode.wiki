@@ -46,8 +46,8 @@
 <br/>`make -f arm_v6_linux.mk all`
 ## Настроить точку доступа SKD
 Скачиваем программы
-<br/>apt-get install isc-dhcp-server
-<br/>apt-get install hostapd
+<br/>`apt-get install isc-dhcp-server`
+<br/>`apt-get install hostapd`
 <br/>
 <br/>Редактируем файлы
 <br/>`nano /etc/dhcp/dhcpd.conf`
@@ -77,7 +77,7 @@
 <br/>netmask 255.255.255.0
 <br/>gateway 10.0.0.1
 <br/>
-<br/>nano /etc/rc.local
+<br/>`nano /etc/rc.local`
 <br/>sudo -u root -p root service isc-dhcp-server start
 <br/>sudo -u root -p root hostapd -B /etc/hostapd/hostapd.conf
 <br/>
