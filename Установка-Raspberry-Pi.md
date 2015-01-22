@@ -72,6 +72,9 @@
 <br/>
 <br/>`nano /etc/network/interfaces`
 <br/>auto wlan0
+<br/>allow-hotplug wlan0
+<br/>iface wlan0 inet manual
+<br/>wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf
 <br/>iface wlan0 inet static
 <br/>address 10.0.0.1
 <br/>netmask 255.255.255.0
