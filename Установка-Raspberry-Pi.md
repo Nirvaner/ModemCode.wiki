@@ -43,7 +43,7 @@
 <br/>`wget "http://citylan.dl.sourceforge.net/project/snap7/1.3.0/snap7-full-1.3.0.tar.gz"`
 <br/>`tar -xzvf snap7-full-1.3.0.tar.gz`
 <br/>`cd snap7-full-1.3.0/build/unix`
-<br/>`make -f arm_v6_linux.mk all`
+<br/>`make -f arm_v6_linux.mk install`
 ## Настроить точку доступа SKD
 Скачиваем программы
 <br/>`apt-get install isc-dhcp-server`
