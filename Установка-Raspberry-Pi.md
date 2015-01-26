@@ -1,10 +1,9 @@
 ## Установка/Настройка raspbian
 В этом меню отключаем GUI, включаем SSH и т.д.
 <br/>`raspi-config`
-## Удаление GUI
+## Чистка системы (удаление GUI и т.п.)
 Нужно обязательно отключить gui через меню `raspi-config` и подключить к интернету
 <br/>`apt-get remove --purge x11-common`
-<br/>`apt-get remove --purge lxde`
 <br/>`apt-get autoremove`
 ## Обновляем raspbian
 `sudo apt-get update`
