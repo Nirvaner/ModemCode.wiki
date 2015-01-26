@@ -3,7 +3,7 @@
 <br/>`raspi-config`
 ## Удаление GUI
 Нужно обязательно отключить gui через меню `raspi-config` и подключить к интернету
-<br/>`apt-get remove -purge x11-common`
+<br/>`apt-get remove --purge x11-common`
 <br/>`apt-get remove --purge lxde`
 <br/>`apt-get autoremove`
 ## Обновляем raspbian
