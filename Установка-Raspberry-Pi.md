@@ -55,7 +55,7 @@
 <br/>Редактируем файлы
 <br/>`nano /etc/dhcp/dhcpd.conf`
 <br/>subnet 10.0.0.0 netmask 255.255.255.0 {
-<br/>range 10.0.0.10 10.10.0.20;
+<br/>range 10.0.0.10 10.0.0.20;
 <br/>option domain-name-servers 8.8.8.8;
 <br/>option routers 10.0.0.1;
 <br/>interface wlan0;
