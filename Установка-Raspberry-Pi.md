@@ -39,7 +39,10 @@
 <br/>Последняя строка в этом файле должна выглядеть так
 <br/>`root ALL = NOPASSWD: /opt/sakis3g/sakis3g`
 ## Установить snap7 для питона
-Чтобы скачать последнюю версию snap7, нужно перейти на офсайт [http://snap7.sourceforge.net/](http://snap7.sourceforge.net/)
+`apt-get install python-pip`
+<br/>`pip install python-snap7`
+<br/>`ldconfig`
+<br/>Чтобы скачать последнюю версию snap7, нужно перейти на офсайт [http://snap7.sourceforge.net/](http://snap7.sourceforge.net/)
 <br/>`wget "http://citylan.dl.sourceforge.net/project/snap7/1.3.0/snap7-full-1.3.0.tar.gz"`
 <br/>`tar -xzvf snap7-full-1.3.0.tar.gz`
 <br/>`cd snap7-full-1.3.0/build/unix`
