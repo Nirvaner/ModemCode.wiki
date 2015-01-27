@@ -28,7 +28,7 @@
 ### Установка sakis3g
 Скачиваем
 <br/>`cd /devir/install`
-<br/>`wget "http://www.sakis3g.org/versions/latest/armv4t/sakis3g.gz"`
+<br/>`wget "http://www.sakis3g.com/downloads/sakis3g.tar.gz" -O sakis3g.tar.gz`
 <br/>`tar -xzvf sakis3g.tar.gz`
 <br/>`chmod +x sakis3g`
 <br/>`sudo mkdir -p /opt/sakis3g/`
