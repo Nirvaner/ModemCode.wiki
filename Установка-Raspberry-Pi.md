@@ -2,7 +2,7 @@
 В этом меню отключаем GUI, включаем SSH и т.д.
 <br/>`raspi-config`
 ## Чистка системы (удаление GUI и т.п.)
-Нужно обязательно отключить gui через меню `raspi-config` и подключить к интернету
+Нужно обязательно отключить gui через меню `raspi- config` и подключить к интернету
 <br/>`apt-get remove --purge x11-common`
 <br/>`apt-get autoremove`
 ## Обновляем raspbian
@@ -74,15 +74,21 @@
 <br/>macaddr_acl=0
 <br/>
 <br/>`nano /etc/network/interfaces`
+<br/>auto lo
+<br/>iface lo inet loopback
+<br/>
+<br/>auto eth0
+<br/>allow-hotplup eth0
+<br/>iface eth0 inet static
+<br/>address 192.168.66.200
+<br/>netmask 255.255.255.0
+<br/>gateway 192.168.66.5
+<br/>
 <br/>auto wlan0
 <br/>allow-hotplug wlan0
-<br/>#iface wlan0 inet manual
-<br/>#wpa-roam /etc/wpa_supplicant/wpa_supplicant.conf
 <br/>iface wlan0 inet static
 <br/>address 10.0.0.1
 <br/>netmask 255.255.255.0
-<br/>network 10.0.0.0
-<br/>broadcast 10.0.0.255
 <br/>gateway 10.0.0.1
 <br/>
 <br/>`nano /etc/rc.local`
