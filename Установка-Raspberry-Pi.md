@@ -41,12 +41,12 @@
 ## Установить snap7 для питона
 `apt-get install python-pip`
 <br/>`pip install python-snap7`
-<br/>`ldconfig`
 <br/>Чтобы скачать последнюю версию snap7, нужно перейти на офсайт [http://snap7.sourceforge.net/](http://snap7.sourceforge.net/)
 <br/>`wget "http://citylan.dl.sourceforge.net/project/snap7/1.3.0/snap7-full-1.3.0.tar.gz"`
 <br/>`tar -xzvf snap7-full-1.3.0.tar.gz`
 <br/>`cd snap7-full-1.3.0/build/unix`
 <br/>`make -f arm_v6_linux.mk install`
+<br/>`ldconfig`
 ## Настроить точку доступа SKD
 Скачиваем программы
 <br/>`apt-get install isc-dhcp-server`
