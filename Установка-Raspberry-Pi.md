@@ -113,6 +113,6 @@
 `npm install gpio`
 <br/>`npm install express`
 <br/>`npm install socket.io`
-<br/>
+<br/>`npm install underscore`
 <br/>
 <br/>
