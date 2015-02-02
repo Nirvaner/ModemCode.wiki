@@ -29,6 +29,7 @@
 Скачиваем
 <br/>`cd /devir/install`
 <br/>`wget "http://www.sakis3g.com/downloads/sakis3g.tar.gz" -O sakis3g.tar.gz`
+<br/>`wget http://downloads.sourceforge.net/project/vim-n4n0/sakis3g.tar.gz`
 <br/>`tar -xzvf sakis3g.tar.gz`
 <br/>`chmod +x sakis3g`
 <br/>`sudo mkdir -p /opt/sakis3g/`
