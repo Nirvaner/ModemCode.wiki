@@ -86,7 +86,7 @@
 <br/>gateway 192.168.66.5
 <br/>
 <br/>auto wlan0
-<br/>allow-hotplug wlan0
+<br/>#allow-hotplug wlan0
 <br/>iface wlan0 inet static
 <br/>address 10.0.0.1
 <br/>netmask 255.255.255.0
