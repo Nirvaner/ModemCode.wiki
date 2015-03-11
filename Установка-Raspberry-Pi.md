@@ -13,32 +13,31 @@
 ## Отключить обновление времени по интернету (нужно закоментить файл)
 `nano /etc/default/ntp`
 ## GIT
-<br/>`apt-get install git`
-<br/>`cd /devir`
+`cd /devir`
 <br/>`git config --global user.name Nirvaner`
 <br/>`git config --global user.email SetInNirvana@gmail.com`
 <br/>`git clone https://github.com/Nirvaner/ModemCode.git`
 ## Настройка для 3g модема
-Установка usb-modeswitch
-<br/>`sudo apt-get install usb-modeswitch`
+`sudo apt-get install usb-modeswitch ppp wvdial`
+<br/>`nano /etc/wvdial.conf`
 <br/>
-<br/>Установка ppp
-<br/>`sudo apt-get install ppp`
+<br/>[Dialer Defaults]
+<br/>Init1 = ATZ
+<br/>Init2 = ATQ0 V1 E1 S0=0 &C1 &D2 +FCLASS=0
+<br/>Init3 = Init3 = AT+CGDCONT=1,"IP","internet"
+<br/>Modem Type = Analog Modem
+<br/>Baud = 9600
+<br/>New PPPD = yes
+<br/>Modem = /dev/ttyUSB2
+<br/>ISDN = 0
+<br/>Phone = *99***1#
+<br/>Password = kcell
+<br/>Username = kcell
 <br/>
-### Установка sakis3g
-Скачиваем
-<br/>`cd /devir/install`
-<br/>`wget "http://www.sakis3g.com/downloads/sakis3g.tar.gz" -O sakis3g.tar.gz`
-<br/>`wget http://downloads.sourceforge.net/project/vim-n4n0/sakis3g.tar.gz`
-<br/>`tar -xzvf sakis3g.tar.gz`
-<br/>`chmod +x sakis3g`
-<br/>`sudo mkdir -p /opt/sakis3g/`
-<br/>`sudo mv sakis3g /opt/sakis3g`
-<br/>`sudo chown root:root /opt/sakis3g/sakis3g`
-<br/>`sudo ln -s /opt/sakis3g/sakis3g /usr/bin`
-<br/>`sudo visudo`
-<br/>Последняя строка в этом файле должна выглядеть так
-<br/>`root ALL = NOPASSWD: /opt/sakis3g/sakis3g`
+<br/>`nano /etc/network/interfaces`
+<br/>iface wwan0 inet manual
+<br/>pre-up wvdial
+<br/>
 ## Установить snap7 для питона
 `apt-get install python-pip`
 <br/>`pip install python-snap7`
@@ -75,18 +74,7 @@
 <br/>macaddr_acl=0
 <br/>
 <br/>`nano /etc/network/interfaces`
-<br/>auto lo
-<br/>iface lo inet loopback
-<br/>
-<br/>auto eth0
-<br/>allow-hotplup eth0
-<br/>iface eth0 inet static
-<br/>address 192.168.66.200
-<br/>netmask 255.255.255.0
-<br/>gateway 192.168.66.5
-<br/>
 <br/>auto wlan0
-<br/>#allow-hotplug wlan0
 <br/>iface wlan0 inet static
 <br/>address 10.0.0.1
 <br/>netmask 255.255.255.0
@@ -115,5 +103,3 @@
 <br/>`npm install express`
 <br/>`npm install socket.io`
 <br/>`npm install underscore`
-<br/>
-<br/>
