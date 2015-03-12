@@ -38,6 +38,17 @@
 <br/>iface wwan0 inet manual
 <br/>pre-up wvdial
 <br/>
+<br/>`nano /devir/scripts/rebind.sh`
+<br/>#!/bin/bash
+<br/>pid = "$(pidof wvdial)"
+<br/>if test "$pid" = ""; then kill $pid fi
+<br/>echo '1-1.3' > /sys/bus/usb/drivers/usb/unbind
+<br/>while test "$(pidof wvdial)" = "" ; do
+<br/>sleep 1
+<br/>done
+<br/>echo '1-1.3' > /sys/bus/usb/drivers/usb/bind
+<br/>exit 0
+<br/>
 ## Установить snap7 для питона
 `apt-get install python-pip`
 <br/>`pip install python-snap7`
