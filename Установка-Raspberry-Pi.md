@@ -62,8 +62,8 @@
 <br/>sudo -u root -p root hostapd -B /etc/hostapd/hostapd.conf
 <br/>
 <br/>Скачиваем в папку /devir/install файл sakis3g
-<br/>
-<br/>
+<br/>`sudo chmod +x sakis3g`
+<br/>`sudo cp sakis3g /usr/bin/`
 ## Установить node js
 <br/>Скачиваем
 <br/>`wget http://nodejs.org/dist/v0.10.2/node-v0.10.2-linux-arm-pi.tar.gz`
