@@ -13,42 +13,11 @@
 ## Отключить обновление времени по интернету (нужно закоментить файл)
 `nano /etc/default/ntp`
 ## GIT
-`cd /devir`
+`mkdir /devir`
+<br/>`cd /devir`
 <br/>`git config --global user.name Nirvaner`
 <br/>`git config --global user.email SetInNirvana@gmail.com`
 <br/>`git clone https://github.com/Nirvaner/ModemCode.git`
-## Настройка для 3g модема
-`sudo apt-get install usb-modeswitch ppp wvdial`
-<br/>`nano /etc/wvdial.conf`
-<br/>
-<br/>[Dialer Defaults]
-<br/>Init1 = ATZ
-<br/>Init2 = ATQ0 V1 E1 S0=0 &C1 &D2 +FCLASS=0
-<br/>Init3 = Init3 = AT+CGDCONT=1,"IP","internet"
-<br/>Modem Type = Analog Modem
-<br/>Baud = 9600
-<br/>New PPPD = yes
-<br/>Modem = /dev/ttyUSB2
-<br/>ISDN = 0
-<br/>Phone = *99***1#
-<br/>Password = kcell
-<br/>Username = kcell
-<br/>
-<br/>`nano /etc/network/interfaces`
-<br/>iface wwan0 inet manual
-<br/>pre-up wvdial
-<br/>
-<br/>`nano /devir/scripts/rebind.sh`
-<br/>#!/bin/bash
-<br/>pid = "$(pidof wvdial)"
-<br/>if test "$pid" = ""; then kill $pid fi
-<br/>echo '1-1.3' > /sys/bus/usb/drivers/usb/unbind
-<br/>while test "$(pidof wvdial)" = "" ; do
-<br/>sleep 1
-<br/>done
-<br/>echo '1-1.3' > /sys/bus/usb/drivers/usb/bind
-<br/>exit 0
-<br/>
 ## Установить snap7 для питона
 `apt-get install python-pip`
 <br/>`pip install python-snap7`
@@ -58,11 +27,8 @@
 <br/>`cd snap7-full-1.3.0/build/unix`
 <br/>`make -f arm_v6_linux.mk install`
 <br/>`ldconfig`
-## Настроить точку доступа SKD
-Скачиваем программы
-<br/>`apt-get install isc-dhcp-server`
-<br/>`apt-get install hostapd`
-<br/>
+## Настройка сетевых интерфейсов
+`apt-get install isc-dhcp-server hostapd ppp usb_modeswitch`
 <br/>Редактируем файлы
 <br/>`nano /etc/dhcp/dhcpd.conf`
 <br/>subnet 10.0.0.0 netmask 255.255.255.0 {
@@ -94,6 +60,9 @@
 <br/>`nano /etc/rc.local`
 <br/>sudo -u root -p root service isc-dhcp-server start
 <br/>sudo -u root -p root hostapd -B /etc/hostapd/hostapd.conf
+<br/>
+<br/>Скачиваем в папку /devir/install файл sakis3g
+<br/>
 <br/>
 ## Установить node js
 <br/>Скачиваем
