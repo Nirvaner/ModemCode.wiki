@@ -70,14 +70,9 @@
 <br/>Распаковываем
 <br/>`tar -xvzf node-v0.10.2-linux-arm-pi.tar.gz`
 <br/>Можно перенести в любую папку и использовать
-<br/>`mv node-v0.10.2-linux-arm-pi /devir/ModemCode/skd/`
-<br/>Переименовать
-<br/>`mv node-v0.10.2-linux-arm-pi NodeJs`
-<br/>Регистрируем переменные в системе
-<br/>`NODE_JS_HOME=/devir/ModemCode/skd/NodeJs`
-<br/>`PATH=$PATH:$NODE_JS_HOME/bin`
-<br/>Проверяем регистрацию
-<br/>`npm —version`
+<br/>`mv node-v0.10.12-linux-arm-pi /opt/node/`
+<br/>`echo 'export PATH="$PATH:/opt/node/bin"' >> ~/.bashrc`
+<br/>`source ~/.bashrc`
 ### Установка node_modules
 `npm install gpio`
 <br/>`npm install express`
